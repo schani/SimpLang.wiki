@@ -2,6 +2,18 @@
 
 [SimpLang intro video](https://www.youtube.com/watch?v=01lvVKT-Z_4)
 
+## Book recommendations
+
+You shouldn't need a book for this course, but since somebody asked, here are recommendations:
+
+[Modern Compiler Implementation](http://www.cs.princeton.edu/~appel/modern/)
+
+This is a good, reasonably modern book, that touches on many topics but doesn't go super deep.  You'll probably be happy with this.
+
+[Engineering a Compiler](https://www.amazon.com/Engineering-Compiler-Keith-Cooper-ebook/dp/B00J5AS70G/)
+
+I have not read this book, but it comes highly recommended and looks great.  It seems quite detailed when it comes to code generation and optimization, but, unlike the book above, it barely talks about object-oriented programming languages, and garbage collection, for instance.
+
 ## Calls
 
 **Monday, January 30th, 7am PST**
