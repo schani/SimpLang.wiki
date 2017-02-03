@@ -26,4 +26,8 @@ Intro to the course, what we're trying to do, and why.  Assignment 1.1, writing 
 
 **Friday, February 3rd, 2pm PST**
 
+[Video](https://www.youtube.com/watch?v=tgpCrbfdJqw)
+
+Implementing assignment 1.1.  Explaining assignment 1.2, writing a parser for integers and `if` expressions.
+
 **Sunday, February 12th, 2pm PST**
