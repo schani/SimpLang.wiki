@@ -30,4 +30,4 @@ Intro to the course, what we're trying to do, and why.  Assignment 1.1, writing 
 
 Implementing assignment 1.1.  Explaining assignment 1.2, writing a parser for integers and `if` expressions.
 
-**Sunday, February 19th, 2pm PST**
+**Sunday, February 26th, 2pm PST**
