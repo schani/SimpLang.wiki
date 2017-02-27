@@ -31,3 +31,13 @@ Intro to the course, what we're trying to do, and why.  Assignment 1.1, writing 
 Implementing assignment 1.1.  Explaining assignment 1.2, writing a parser for integers and `if` expressions.
 
 **Sunday, February 26th, 2pm PST**
+
+[Video](https://www.youtube.com/watch?v=INE6ATfbnXQ)
+
+Implementing assignment 1.2.  Explaining assignment 1.3, writing an interpreter for integer and `if` expressions.
+
+**Friday, March 3rd, 2pm PST**
+
+**Monday, March 6th, 7am PST**
+
+**Sunday, March 19th, 2pm PST**
