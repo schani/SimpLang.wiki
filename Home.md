@@ -38,6 +38,10 @@ Implementing assignment 1.2.  Explaining assignment 1.3, writing an interpreter 
 
 **Friday, March 3rd, 2pm PST**
 
+[Video](https://www.youtube.com/watch?v=Ue2Lrb0tUmI)
+
+Implementing assignment 1.3.  Explaining assignment 1.4, writing a parser for unary and binary expressions.
+
 **Monday, March 6th, 7am PST**
 
 **Sunday, March 19th, 2pm PST**
