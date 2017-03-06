@@ -44,4 +44,8 @@ Implementing assignment 1.3.  Explaining assignment 1.4, writing a parser for un
 
 **Monday, March 6th, 7am PST**
 
+[Video](https://www.youtube.com/watch?v=cNAeCY3tF6s)
+
+Implementing assignment 1.4.  Explaining assignment 1.5, interpreting operator expressions.
+
 **Sunday, March 19th, 2pm PST**
