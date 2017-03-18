@@ -48,4 +48,6 @@ Implementing assignment 1.3.  Explaining assignment 1.4, writing a parser for un
 
 Implementing assignment 1.4.  Explaining assignment 1.5, interpreting operator expressions.
 
-**Sunday, March 19th, 2pm PST**
+**Monday, March 20th, 7am PST**
+
+**Sunday, March 27th, 2pm PST**
