@@ -50,4 +50,8 @@ Implementing assignment 1.4.  Explaining assignment 1.5, interpreting operator e
 
 **Monday, March 20th, 7am PST**
 
-**Sunday, March 27th, 2pm PST**
+[Video](https://www.youtube.com/watch?v=y-vCPsk_n4s)
+
+Implementing assignment 1.5.  Explaining assignment 1.6, parsing let expressions and identifiers.
+
+**Sunday, March 26th, 2pm PST**
