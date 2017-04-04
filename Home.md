@@ -55,3 +55,7 @@ Implementing assignment 1.4.  Explaining assignment 1.5, interpreting operator e
 Implementing assignment 1.5.  Explaining assignment 1.6, parsing let expressions and identifiers.
 
 **Sunday, March 26th, 2pm PST**
+
+[Video](https://www.youtube.com/watch?v=gYRN_PVqFfk)
+
+Implementing assignment 1.6.  Explaining assignment 1.7, interpreting let and identifiers.
