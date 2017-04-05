@@ -59,3 +59,9 @@ Implementing assignment 1.5.  Explaining assignment 1.6, parsing let expressions
 [Video](https://www.youtube.com/watch?v=gYRN_PVqFfk)
 
 Implementing assignment 1.6.  Explaining assignment 1.7, interpreting let and identifiers.
+
+**Wednesday, April 5th, 10am PST**
+
+[Video](https://www.youtube.com/watch?v=LugTMeqVcbA)
+
+Implementing assignment 1.7.  Explaining assignment 1.8, parsing loop and recur.
