@@ -71,3 +71,9 @@ Implementing assignment 1.7.  Explaining assignment 1.8, parsing loop and recur.
 [Video](https://www.youtube.com/watch?v=I9mxUurQvb4)
 
 Implementing assignment 1.8.  Explaining assignment 1.9, interpreting loop/recur.
+
+**Friday, April 21st, 2pm PST**
+
+[Video](https://www.youtube.com/watch?v=0l8Qq_g-ohs)
+
+Implementing assignment 1.9.  Explaining assignment 1.10, operator precedence.
